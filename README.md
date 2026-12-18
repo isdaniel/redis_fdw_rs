@@ -610,3 +610,8 @@ This project is licensed under the terms specified in the LICENSE file.
 - **redis**: Redis client library for Rust with integrated R2D2 connection pooling and TLS support
 - **r2d2**: Generic connection pool library providing efficient connection management and reuse
 - **rustls**: TLS implementation (pulled in via redis crate's `tls-rustls` feature)
+
+## Resources
+
+- [Blog post](https://isdaniel.github.io/rust-pgrx-extension-fdw/)
+- [Blog homepage](https://isdaniel.github.io/)
